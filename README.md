@@ -1,4 +1,4 @@
-# Hi, I'm Mateo D. Williams 👋
+# Hi, I'm Mateo Williams
 
 I hold **two Bachelor's degrees** — one in **Physics** and one in **Data Science** (University of Buenos Aires) — and I'm currently **finishing two Master's degrees** in the same fields.
 
